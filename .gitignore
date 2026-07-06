@@ -1,0 +1,54 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Hugging Face and local caches
+.cache/
+hf_home/
+
+# Experiment data, outputs, logs, and trackers
+data/
+outputs/
+logs/
+runs/
+wandb/
+reproduce/data/
+reproduce/outputs/
+reproduce/logs/
+reproduce/runs/
+reproduce/wandb/
+
+# Model and checkpoint artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Local scratch files
+*.log
+*.out
+tmp.py
+scratch/
+snapshot/
+snapshot*/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
